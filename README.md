@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# 韩宵 · Han Xiao
+# 韩宵 · Xiao Han
 
 **AI 原生全栈开发者 | Vibe Coding 深度实践者**
 
